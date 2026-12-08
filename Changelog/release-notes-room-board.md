@@ -5,6 +5,16 @@ icon: paste
 order: 800
 ---
 
+
+## v.2.1.0
+Platform: Microsoft Windows |  Progressive Web App
+Release date: 2026-12-10
++++ New :icon-shield-check:
+- [x]  HXA Calendar Resource Display: Room Board now displays the resources that are linked to the newly introduced HXA calendar, giving users a live and accurate view of resource schedules directly on the board.
+notifications.
+
++++
+
 ## v.2.0.0
 Platform: Microsoft Windows |  Progressive Web App
 Release date: 2026-08-03

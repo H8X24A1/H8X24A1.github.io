@@ -6,6 +6,13 @@ order: 700
 ---
 # HXA.io Door Connect for Microsoft Teams
 
+## v.2.0.0
+Release date: 2026-10-22
+
++++ New :icon-shield-check:
+
+
+ - [x] New design for Door Connect.
 ## v.1.0.0
 Release date: 2026-08-03
 
