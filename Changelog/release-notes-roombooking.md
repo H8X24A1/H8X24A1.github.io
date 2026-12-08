@@ -4,8 +4,18 @@ label: HXA Room Booking
 icon: paste
 order: 900
 ---
+
+## v5.6.0
+Platform: Android OS | Apple iOS | Microsoft Windows | Progressive web App | HXA Display
+Release date: 2026-12-10
++++ New :icon-shield-check:
+- [x] Real-Time Availability Filter on Floor Plan: Resources on the floor plan can now be filtered by real-time availability, helping users quickly identify and book free spaces.
+- [x] NFC Check-Out Improvements: The NFC check-out feature has been refined for a more reliable and seamless experience.
+
++++
+
 ## v5.5.0
-Platform: Android OS | Apple iOS | Microsoft Windows | Progressive web App 
+Platform: Android OS | Apple iOS | Microsoft Windows | Progressive web App | HXA Display
 Release date: 2026-10-24
 +++ New :icon-shield-check:
 - [x] NFC Check-out: quickly and contactlessly release rooms and resources via NFC.

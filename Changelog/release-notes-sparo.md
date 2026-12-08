@@ -5,6 +5,22 @@ icon: paste
 order: 1100
 ---
 
+## v4.4.0
+Release date: 2026-12-10
++++  New :icon-shield-check:
+- [x] Contextual AI Messages: Sparo AI now delivers contextual messages tailored to the user's current situation, making interactions more relevant and actionable.
+- [x] Voice Recognition for AI: Users can now speak to the Sparo AI assistant directly, enabling hands-free booking and queries via voice input.
+- [x] Clickable Daily Overview: Bookings in the daily overview are now tappable, allowing users to open and view the full details of each booking directly from the Dashboard.
+- [x] Real-Time Availability Filter on Floor Plan: Users can now filter resources on the floor plan by real-time availability, making it faster to find and book a free space.
+
+
++++ Improved :icon-thumbsup:
+- [x] Smarter AI Assistant: The AI assistant now intelligently suggests resource UPNs and attendee names based on context, reducing manual input and speeding up the booking flow.
+- [x] Extended Booking and Invitations Management: Users can now extend an existing booking or respond to a booking invitation directly from within Sparo AI.
+- [x] Booking from a Teams channel: Ability to respond to an invitation created from teams channel.
+
++++
+
 
 ## v4.3.0
 Release date: 2026-10-24

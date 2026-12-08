@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Retype: Start local site",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"--yes",
+				"--package=retypeapp",
+				"retype",
+				"start"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
