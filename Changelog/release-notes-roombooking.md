@@ -10,7 +10,6 @@ Platform: Android OS | Apple iOS | Microsoft Windows | Progressive web App | HXA
 Release date: 2026-12-10
 +++ New :icon-shield-check:
 - [x] Real-Time Availability Filter on Floor Plan: Resources on the floor plan can now be filtered by real-time availability, helping users quickly identify and book free spaces.
-Enhancements
 - [x] NFC Check-Out Improvements: The NFC check-out feature has been refined for a more reliable and seamless experience.
 
 +++

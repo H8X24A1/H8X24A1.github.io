@@ -8,7 +8,6 @@ order: 1100
 ## v4.4.0
 Release date: 2026-12-10
 +++  New :icon-shield-check:
-New
 - [x] Contextual AI Messages: Sparo AI now delivers contextual messages tailored to the user's current situation, making interactions more relevant and actionable.
 - [x] Voice Recognition for AI: Users can now speak to the Sparo AI assistant directly, enabling hands-free booking and queries via voice input.
 - [x] Clickable Daily Overview: Bookings in the daily overview are now tappable, allowing users to open and view the full details of each booking directly from the Dashboard.
