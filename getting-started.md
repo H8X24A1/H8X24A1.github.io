@@ -39,7 +39,7 @@ Choose the connection model that matches the resource:
 
 | Calendar connection | Setup |
 | --- | --- |
-| HXA-hosted calendar | HXA.io Local Connector and the Calendars area in the portal |
+| HXA.io Calendar | HXA Local Connector and the Calendars area in the portal |
 | Microsoft 365 room or equipment mailbox | Microsoft Office 365 Resources connector using Microsoft Graph |
 | Exchange calendar through the portal | Microsoft Exchange connector using EWS |
 | Direct access from an HXA Display to an on-premises Exchange server | Optional local EWS connection add-on, configured on the display |
