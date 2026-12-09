@@ -1,3 +1,11 @@
+## v.3.4.0
+Release date: 2026-12-10
++++ Improved :icon-thumbsup:
+- [x] Refreshed Login Page: The login experience has been updated with an improved UI design for a cleaner and more modern look.
+- [x]Export Insights Reports: Users can now export their insights reports directly from the Portal in PDF, XLSX, or CSV format, making it easier to share and analyse data outside the platform.
+
++++
+
 ## v.3.3.0
 Release date: 2026-10-23
 +++ New :icon-shield-check:
